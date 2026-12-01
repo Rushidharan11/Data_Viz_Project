@@ -36,7 +36,7 @@ The dataset is based on visually documented evidence and is not a complete recor
 
 ## Screenshots
 
-![Stacked Mirror Chart](screenshots/Stacked_Mirror.jpg)
+![Stacked Mirror Chart](screenshots/Mirror_Stacked.jpg)
 
 ![Bar Chart](screenshots/Icicle_chart.jpg)
 
